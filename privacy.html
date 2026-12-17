@@ -71,13 +71,33 @@ of it is uploaded, synchronised, backed up to us, or shared with anyone.</p>
 </tbody>
 </table>
 <p>Uninstalling VGrab deletes all of it.</p>
+<p>If you set a PIN for the Downloads tab, VGrab stores a salted hash of it on your
+device, never the PIN itself. The PIN is a screen lock, not encryption.</p>
+<p>If you turn on fingerprint unlock, the check is done by Android. VGrab is only
+told whether it passed and never sees or stores your fingerprint.</p>
+<p>The Google Play version may show Google Play's own rating card. Anything you
+enter there goes to Google Play, not to VGrab.</p>
 <h2>Saved files</h2>
-<p>Video you choose to save is written to <strong>Movies/VGrab</strong> and audio to <strong>Music/VGrab</strong>, using
-Android's MediaStore, which is why they appear in your gallery and music apps. Those files
-belong to you. VGrab does not read, index, upload or transmit them, and
-deleting the app does not delete them.</p>
+<p>Files you save are kept in one of two places, and VGrab does not upload or
+transmit them from either.</p>
+<ul>
+<li><strong>Inside VGrab.</strong> By default a saved file stays in VGrab's private storage.
+  Other apps and your gallery cannot see it, and it is left out of device
+  backups. Because it lives inside the app, <strong>uninstalling VGrab or clearing
+  its storage deletes these files.</strong></li>
+<li><strong>On your phone.</strong> With Premium, files can be saved to <strong>Movies/VGrab</strong>
+  (video) and <strong>Music/VGrab</strong> (audio) using Android's MediaStore, which is why
+  they appear in your gallery and music apps. Deleting the app does not delete
+  them.</li>
+</ul>
+<h2>Purchases</h2>
+<p>Premium is a monthly or yearly subscription sold through Google Play. The purchase, your payment details and
+your Google account are handled entirely by Google; VGrab never sees them.
+VGrab asks Google Play, on your device, one question — whether the signed-in
+Google account owns Premium — and remembers the yes or no on your device.
+Google's handling of your purchase is covered by Google's own privacy policy.</p>
 <h2>Network connections</h2>
-<p>VGrab makes network requests in exactly three situations:</p>
+<p>VGrab itself makes network requests in exactly three situations:</p>
 <ol>
 <li><strong>Loading a page you asked for</strong>, and the resources that page requests —
    the same connections any browser would make.</li>
